@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>One-hand Translator · Android</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <style>
+    html, body, #root { margin: 0; padding: 0; height: 100%; }
+    body {
+      font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+      background: #f1ede4;
+      color: #1f2622;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    button { font-family: inherit; }
+    @keyframes slideUp {
+      from { transform: translateY(100%); }
+      to { transform: translateY(0); }
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+  </style>
+
+  <script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+</head>
+<body>
+  <template id="__bundler_thumbnail" data-bg-color="#f1ede4">
+    <svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+      <rect width="1200" height="800" fill="#f1ede4"/>
+      <!-- Aida bubble mark, large + centered -->
+      <g transform="translate(390 130) scale(7)">
+        <path d="M16 4 H48 C56.84 4 60 7.16 60 16 V40 C60 48.84 56.84 52 48 52 H22 L10 60 L14 50.5 C7.6 49.2 4 45.6 4 40 V16 C4 7.16 7.16 4 16 4 Z"
+              fill="#3f6f5f"/>
+        <text x="20" y="40" font-family="ui-sans-serif, system-ui" font-size="30"
+              font-weight="700" fill="#f5f1ea" letter-spacing="-1" text-anchor="middle"
+              transform="rotate(-6 20 40)">A</text>
+        <text x="42" y="42" font-family="ui-sans-serif, system-ui" font-size="26"
+              font-weight="700" fill="#c0633a" text-anchor="middle"
+              transform="rotate(4 42 42)">あ</text>
+        <circle cx="13" cy="56" r="1.6" fill="#c0633a"/>
+      </g>
+      <text x="600" y="700" text-anchor="middle" font-family="ui-monospace, monospace"
+            font-size="22" fill="#3f6f5f" letter-spacing="6">AIDA · TRANSLATOR</text>
+    </svg>
+  </template>
+  <div id="root"></div>
+
+  <script type="text/babel" src="frames/design-canvas.jsx"></script>
+  <script type="text/babel" src="frames/tweaks-panel.jsx"></script>
+  <script type="text/babel" src="src/icons.jsx"></script>
+  <script type="text/babel" src="src/data.jsx"></script>
+  <script type="text/babel" src="src/components.jsx"></script>
+  <script type="text/babel" src="src/variants.jsx"></script>
+  <script type="text/babel" src="src/logo.jsx"></script>
+  <script type="text/babel" src="src/settings-screen.jsx"></script>
+  <script type="text/babel" src="src/scan-screens.jsx"></script>
+  <script type="text/babel" src="src/app.jsx"></script>
+</body>
+</html>
